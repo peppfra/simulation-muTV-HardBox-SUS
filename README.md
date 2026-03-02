@@ -1,4 +1,5 @@
 # Progetto Simulazione muTV HB
+cc -c box_overlap.c && g++ -std=c++17 -O3 sim_muTV_HB.cpp box_overlap.o -o sim_muTV_HB && ./sim_muTV_HB
 
 ### FILE cpp NECESSARI
 * `sim_muTV_HB.cpp`
