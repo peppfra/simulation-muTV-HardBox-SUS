@@ -53,6 +53,7 @@ class mcsim_SUS_HB: public sim<ntype, particle_type>
   // for calc_acceptance_and_adjust: total trial moves and accepted ones
   // for calculating acceptance rates.
   using bc=sim<ntype, particle_type>;
+  using bc::init_rng;
   using bc::parts, bc::pars, bc::pbc;
   
   // counters used to calculate acceptance rates
@@ -278,6 +279,8 @@ class mcsim_SUS_HB: public sim<ntype, particle_type>
   }
   
   void initialize_run(){
+    init_rng(pars.seed);
+
     // Inizializza W come matrice [totN][totbin]
     W.resize(pars.totN);
     for(int j=0; j<pars.totN; j++){
@@ -589,7 +592,7 @@ class mcsim_SUS_HB: public sim<ntype, particle_type>
         for(bin=0; bin<pars.totbin; bin++){
           reset_counters();
         for (t = 0; t < pars.totsteps; t++){ //pars.totsteps è il # di passi MC per bin
-
+          if (N== pars.Nsnapshot) pars.totsteps=5000;
           #if FILM
           if ((N == pars.Nsnapshot && bin==0 && t<100 && t % 5 == 0) || (N == pars.Nsnapshot  && t % pars.save_snapshot == 0)){
                 save_ovito_snapshot_film(pars.totsteps*bin+t, pars.L, N*pars.v_HB/pars.V, bin);

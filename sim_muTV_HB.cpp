@@ -20,9 +20,6 @@ int main(){
 
     mcsim_SUS_HB<double, particleHB<double>> mc;
     
-    std::cout << "Initializing RNG with seed=0...\n";
-    mc.init_rng(0);
-    
     std::cout << "Running simulation...\n";
     mc.run();
     

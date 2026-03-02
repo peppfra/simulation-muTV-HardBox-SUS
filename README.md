@@ -51,3 +51,6 @@
 ### ALTRI FILE
 * `calculation_v_excl.cpp` -- utilizza la funzione per il calcolo del v_excl numerico in `sim_muTV_HB.hpp`
 * `residual_maker.cpp` -- genera il file `residui_data.dat` da `pressure.dat` (utile per debug)
+
+### CARTELLA best
+* Raccolta degli output della relazione
