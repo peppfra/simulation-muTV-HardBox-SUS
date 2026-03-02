@@ -23,7 +23,7 @@ cc -c box_overlap.c && g++ -std=c++17 -O3 sim_muTV_HB.cpp box_overlap.o -o sim_m
 * `visualizer_hb_film.py` -- serve per generare il video con tutti i frame salvati (se flag FILM è on):
   `python3 visualizer_hb_film.py` (da solo accede alla cartella snapshots creata)
 * `visualizer_hb.py` -- serve per generare il grafico 3D dello snapshot salvato, va chiamato a parte, non è automatico nel codice:
-  `python3 visualizer_hb.py snap_64_1_99.xyz` (con i parametri di default in params.hpp, altrimenti snap sarà salvato con un altro nome)
+  `python3 visualizer_hb.py snap_(N_single_snapshot)_(bin_single_snapshot)_(t_single_snapshot).xyz` 
 
 ---
 
@@ -45,7 +45,7 @@ cc -c box_overlap.c && g++ -std=c++17 -O3 sim_muTV_HB.cpp box_overlap.o -o sim_m
 * `W_ratio_raw.dat` -- rapporti W(N)/W(N-1) per ogni finestra [N-1, N] e per ogni bin
 
 **Cartella snapshot (per il video mp4):**
-* `snap_(N_single_snapshot)_(bin_single_snapshot)_(t).xyz` -- snapshot salvato, il formato era per ovito originariamente, poi adattato a pyvista
+* `snap_(N_single_snapshot)_(bin_single_snapshot)_(t_single_snapshot).xyz` -- snapshot salvato, il formato era per ovito originariamente, poi adattato a pyvista
 
 ---
 
