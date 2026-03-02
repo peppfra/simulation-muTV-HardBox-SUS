@@ -1,0 +1,33 @@
+# Binari e oggetti compilati
+*.o
+*.out
+*.x
+sim_muTV_HB
+calculation_v_excl
+residual_maker
+prova
+
+# Software esterno
+ovito-basic*/
+*.tar.xz
+
+# Output della simulazione (escluso best/)
+pressure.dat
+W_counters.dat
+W_counters_raw.dat
+W_prob.dat
+W_prob_raw.dat
+W_ratio_raw.dat
+residui_data.dat
+snap_*.xyz
+
+# Grafici e Video (escluso best/)
+/*.png
+/*.mp4
+
+# Cartella snapshots temporanea
+snapshots/
+
+# File di sistema
+*:Zone.Identifier
+*.Zone.Identifier
